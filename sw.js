@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sku-vendedor-v5';
+const CACHE_NAME = 'sku-vendedor-v6';
 
 self.addEventListener('install', event => {
   self.skipWaiting();
